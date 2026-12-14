@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skill or sentence?</title><style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1c1b19;--mute:#6b675f;--line:#e4e0d7;--acc:#c2410c}
+@media(prefers-color-scheme:dark){:root{--bg:#161513;--card:#201e1b;--ink:#f1eee7;--mute:#a8a299;--line:#34312c;--acc:#fb923c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{margin:0 0 4px}h2{margin:0;font-size:20px}a{color:var(--acc)}.mute{color:var(--mute)}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:20px}
+.verdict{font-size:28px;font-weight:700;color:var(--acc);margin:10px 0}.bar{display:grid;grid-template-columns:120px 1fr 52px;gap:10px;align-items:center;margin:7px 0}
+.track{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.track i{display:block;height:100%;background:var(--acc)}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line)}
+</style></head><body><main><h1>Skill or sentence?</h1><p class="mute">Do you need that agent skill, or would one sentence in your prompt do the same? Each skill runs on the same tasks three ways. Scores are checks passed. Small samples: read them as hints, not proof.</p>
+<section class="card"><h2>internal-comms</h2><a href="https://github.com/anthropics/skills">source</a>
+<div class="verdict">TOO CLOSE TO CALL</div><p class="mute">Fragile: one judgment could change it.</p>
+<div class="bar"><span>Nothing</span><div class="track"><i style="width:48%"></i></div><b>13/27</b></div><div class="bar"><span>One sentence</span><div class="track"><i style="width:52%"></i></div><b>14/27</b></div><div class="bar"><span>The skill</span><div class="track"><i style="width:67%"></i></div><b>18/27</b></div>
+<details><summary>Task by task</summary><table><tr><th>Task</th><th>Nothing</th><th>Sentence</th><th>Skill</th></tr><tr><td>3p-update</td><td>2/9</td><td>2/9</td><td>5/9</td></tr><tr><td>faq</td><td>4/9</td><td>8/9</td><td>9/9</td></tr><tr><td>newsletter</td><td>7/9</td><td>4/9</td><td>4/9</td></tr></table></details>
+<p><b>The sentence:</b> “Use the format a company would normally use for this kind of internal communication, and keep it concise.”</p>
+<p class="mute">2026-12-14 · claude-sonnet-5-5 · judge claude-haiku-5-5 · 3 runs per task · skill used in 9/9 runs</p></section>
+</main></body></html>

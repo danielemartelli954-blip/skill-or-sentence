@@ -1,0 +1,2 @@
+{ "name": "skill-or-sentence", "description": "Do you need that skill, or just one sentence?", "owner": { "name": "danielemartelli954-blip" },
+  "plugins": [ { "name": "skill-or-sentence", "source": "./", "description": "Find out if a skill beats a one-sentence prompt" } ] }

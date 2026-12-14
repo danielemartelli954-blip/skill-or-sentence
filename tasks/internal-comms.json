@@ -1,0 +1,34 @@
+{
+  "skill": "internal-comms",
+  "source": "https://github.com/anthropics/skills",
+  "sentence": "Use the format a company would normally use for this kind of internal communication, and keep it concise.",
+  "tasks": [
+    {
+      "id": "3p-update",
+      "prompt": "Write the weekly 3P update for the Payments team, to be sent to leadership. My raw notes:\n\n- shipped the new checkout page on Tuesday, conversion went from 61% to 66%\n- refund bug (ticket PAY-212) still open, affects about 40 customers, Marco is on it\n- next week: start the Apple Pay integration, finish the load test\n- load test slipped because the staging environment was down for two days\n- we are still waiting for legal to approve the new terms, no date yet",
+      "checks": [
+        "the update keeps every one of these facts correctly: checkout page shipped, conversion 61% to 66%, refund bug PAY-212 open with about 40 customers affected and Marco on it, Apple Pay integration and load test next week, staging down for two days, legal approval pending with no date.",
+        "a reader can tell apart at a glance what was done, what is planned next and what is blocking or at risk, and no item is filed under the wrong one.",
+        "a busy executive could read the whole update in under one minute: no preamble, no filler, no repeated information, under 180 words."
+      ]
+    },
+    {
+      "id": "faq",
+      "prompt": "Write an FAQ for employees about our new expense policy. The policy:\n\n- from February 1, expenses are submitted only through the Spendly app\n- receipts are required above 15 euros\n- submit within 30 days of the purchase, later claims are rejected\n- meals on business trips are capped at 45 euros per day\n- reimbursement arrives with the next salary\n- questions go to finance@example.com",
+      "checks": [
+        "the FAQ has no preamble or filler, no two questions that repeat each other, and is under 300 words.",
+        "every rule of the policy is answered correctly: start date, Spendly only, receipts above 15 euros, 30-day limit with rejection, 45 euro daily meal cap on business trips, reimbursement with next salary, contact finance@example.com.",
+        "the questions are phrased the way an employee would actually ask them, and each answer starts with the answer itself and stands on its own."
+      ]
+    },
+    {
+      "id": "newsletter",
+      "prompt": "Write this month's company newsletter for all employees. Items to include:\n\n- Sara Bianchi joins as Head of Design on the 3rd\n- the Milan office moves to the second floor on January 20\n- Q4 sales target reached at 104%\n- new parental leave: 16 weeks paid for every parent, starting January 1\n- holiday party December 19 at 6pm, RSVP by December 15",
+      "checks": [
+        "all five items appear with their names, dates and numbers correct.",
+        "an employee skimming it would quickly find what affects them and what they must do: the RSVP deadline is easy to spot and items are visibly separated.",
+        "the text can be sent as it is: no leftover placeholders, no notes to the author inside the newsletter body, a tone suitable for all staff, under 350 words."
+      ]
+    }
+  ]
+}

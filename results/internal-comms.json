@@ -1,0 +1,101 @@
+{
+  "skill": "internal-comms",
+  "source": "https://github.com/anthropics/skills",
+  "sentence": "Use the format a company would normally use for this kind of internal communication, and keep it concise.",
+  "date": "2026-12-14",
+  "model": "claude-sonnet-5-5",
+  "judge": "claude-haiku-5-5",
+  "claudeVersion": "2.1.334",
+  "runsPerTask": 3,
+  "fired": {
+    "count": 9,
+    "of": 9
+  },
+  "arms": {
+    "nothing": {
+      "passed": 13,
+      "total": 27
+    },
+    "sentence": {
+      "passed": 14,
+      "total": 27
+    },
+    "skill": {
+      "passed": 18,
+      "total": 27
+    }
+  },
+  "tasks": {
+    "nothing": [
+      {
+        "task": "3p-update",
+        "passed": 2,
+        "total": 9,
+        "fired": 0,
+        "runs": 3
+      },
+      {
+        "task": "faq",
+        "passed": 4,
+        "total": 9,
+        "fired": 0,
+        "runs": 3
+      },
+      {
+        "task": "newsletter",
+        "passed": 7,
+        "total": 9,
+        "fired": 0,
+        "runs": 3
+      }
+    ],
+    "sentence": [
+      {
+        "task": "3p-update",
+        "passed": 2,
+        "total": 9,
+        "fired": 0,
+        "runs": 3
+      },
+      {
+        "task": "faq",
+        "passed": 8,
+        "total": 9,
+        "fired": 0,
+        "runs": 3
+      },
+      {
+        "task": "newsletter",
+        "passed": 4,
+        "total": 9,
+        "fired": 0,
+        "runs": 3
+      }
+    ],
+    "skill": [
+      {
+        "task": "3p-update",
+        "passed": 5,
+        "total": 9,
+        "fired": 3,
+        "runs": 3
+      },
+      {
+        "task": "faq",
+        "passed": 9,
+        "total": 9,
+        "fired": 3,
+        "runs": 3
+      },
+      {
+        "task": "newsletter",
+        "passed": 4,
+        "total": 9,
+        "fired": 3,
+        "runs": 3
+      }
+    ]
+  },
+  "label": "TOO CLOSE TO CALL",
+  "fragile": true
+}
